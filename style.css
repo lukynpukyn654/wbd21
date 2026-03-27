@@ -1,0 +1,16 @@
+.odkaz{
+  display: inline-block;
+  padding: 12px 24px;
+  margin: 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  background: black;
+  border: 5px solid yellow;
+}
+.odkaz-zpet {
+ position: absolute;
+ top: 5px;
+ left: 5px;
+ z-index: 1;
+
+}

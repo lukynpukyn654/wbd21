@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>formulář by L. Vyka</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Coiny&display=swap" rel="stylesheet">
+  <style> 
+    body {
+        background: brown;
+        font-family: Coiny;
+        }
+        form {
+            background-color: blueviolet;
+            padding: 12px;
+            }
+            form p {
+                background-color: coral;
+                padding: 12px;
+                margin: 24px 12px;
+                box-shadow: 0 0 10px;
+                }
+            input{font-size: 24px;}
+            label{display: block;}
+            .tlacitko {
+        background: black;
+        color: white;
+        padding: 16px 32px;
+        border-radius: 8px;
+        transition: all 0.3s ease;
+        cursor: pointer;
+    }
+    .tlacitko:hover{
+        scale: 1.2;
+    }
+  </style>  <link rel="stylesheet" href="style.css">
+</head>
+<body> <a class="odkaz odkaz-zpet" href="index.html">zpět na hlavní stránku</a>
+  <form>
+    <p>
+<label for="jméno"></label>
+ <input type="text" name="jméno" id="jméno" required>
+    </p>
+    <p>
+        <label for="piss">dnešek je super</label>
+         <input type="checkbox" name="jméno" id="jméno" required>
+            </p>
+            <p>
+                <label for="mood">můj denní zážitek</label>
+                 <input type="radio" name="mood" value="5">
+                 <input type="radio" name="mood" value="4">
+                 <input type="radio" name="mood" value="3">
+                 <input type="radio" name="mood" value="2">
+                 <input type="radio" name="mood" value="1">
+                    úžasný
+                    </p>
+    <p>
+    <label for="file">foto</label>
+    <input type="color" name="barva" id="barva" required>
+    </p>
+    <p>
+    <label for="datum">datum narozeni</label>
+    <input type="date" name="datum" id="datum" required>
+    </p>
+    <p>
+    <label for="no">oblibene cislo</label>
+    <input type="number" name="no" id="no" required>
+    </p>
+    <input type="hidden" name="secret" value="12345">
+     <input type="reset" value="smazat vše">
+     <input class="tlacitko" type="submit" value="poptat">
+     <input class="tlacitko" type="reset" value="smazat vše">
+      <input type="submit" value="poptat">
+  </form>
+</body>
+</html>
